@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy / 隱私權政策 — Dopamine Guard</title>
+  <meta name="description" content="Dopamine Guard privacy policy. How we access, collect, use, and share user and device data.">
+  <style>
+    :root {
+      --bg: #020617;
+      --card: #0f172a;
+      --line: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #34d399;
+      --accent-dim: #064e3b;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.7;
+    }
+    body { padding: 32px 20px 80px; }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin: 8px 0 12px;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin: 36px 0 12px;
+      color: #fff;
+    }
+    h3 {
+      font-size: 1rem;
+      margin: 20px 0 8px;
+      color: #cbd5e1;
+    }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); }
+    a { color: var(--accent); }
+    ul { padding-left: 1.2em; }
+    li { margin: 6px 0; }
+    .meta {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 16px 0 0;
+    }
+    .meta dt {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 10px;
+    }
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 2px 0 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+      margin: 12px 0 20px;
+    }
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      padding: 10px 8px;
+    }
+    th { color: var(--muted); font-weight: 600; }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">Dopamine Guard</div>
+      <h1>Privacy Policy / 隱私權政策</h1>
+      <p class="muted">本政策說明 Dopamine Guard（套件名稱 <code>com.dopamineguard.app</code>）如何存取、收集、使用與分享使用者資料與裝置資料。請仔細閱讀。</p>
+      <dl class="meta">
+        <dt>App / 應用程式</dt>
+        <dd>Dopamine Guard</dd>
+        <dt>Developer / 開發者</dt>
+        <dd>Dopamine Guard（GitHub：<a href="https://github.com/aaronfeng100-web/DopamineGuard">aaronfeng100-web</a>）</dd>
+        <dt>Effective date / 生效日期</dt>
+        <dd>2026-09-18</dd>
+        <dt>Last updated / 最後更新</dt>
+        <dd>2026-09-18</dd>
+        <dt>Privacy contact / 隱私權聯絡</dt>
+        <dd><a href="https://github.com/aaronfeng100-web/DopamineGuard/issues">GitHub Issues</a>（請標示為隱私權／資料刪除請求）</dd>
+      </dl>
+    </header>
+
+    <h2>1. 我們收集哪些資料</h2>
+    <p>Dopamine Guard 是數位健康／用量防衛工具。為了監控你指定的 App 使用時間、顯示提醒，以及產生個人化的覺醒訊息，我們會處理下列資料。</p>
+
+    <h3>1.1 你自行提供的個人檔案</h3>
+    <p>設定身分檔案與防衛契約時，你可能提供：</p>
+    <ul>
+      <li>姓名或暱稱、年齡、性別</li>
+      <li>職業、所在地、興趣</li>
+      <li>時薪估值、職涯／人生目標、榜樣</li>
+      <li>家人連結描述、願望清單與金額</li>
+      <li>拿起手機的主因、下一個里程碑與日期</li>
+      <li>今晚想做的離線行動、作息時間、是否運動</li>
+      <li>每日用量上限、提醒間隔、自訂封鎖 App</li>
+      <li>承諾金／防衛代幣相關設定（目前為 App 內模擬，非真實扣款）</li>
+    </ul>
+    <p>這些資料會儲存在你的裝置上，並同步到 Google Cloud Firestore，用於產生個人化提醒。未填寫的欄位我們不會主動蒐集。</p>
+
+    <h3>1.2 裝置、用量與前景 App</h3>
+    <ul>
+      <li><strong>使用量統計：</strong>在你授權「用量存取」後，讀取各 App 的前景使用時間，以計算今日用量是否超限。</li>
+      <li><strong>前景套件名稱：</strong>透過無障礙服務辨識目前畫面是哪個 App（例如 YouTube），以便即時攔截。我們只使用套件名稱，不用來讀取你在其他 App 裡輸入的文字、密碼或聊天內容。</li>
+      <li><strong>已安裝應用程式清單：</strong>僅在你挑選「自訂封鎖 App」時於本機列出，方便勾選。你選定的套件名稱會一併存入個人檔案。</li>
+      <li><strong>本機裝置識別碼：</strong>App 會在裝置上產生一組隨機 ID（例如 <code>device_...</code>），用來對應雲端個人檔案。這不是 Android Advertising ID，也不是帳號登入。</li>
+    </ul>
+
+    <h3>1.3 通知、疊加層與背景運作</h3>
+    <p>經你授權後，App 可顯示通知、在其他 App 上層顯示提醒，並以前景服務持續監控用量。這些權限用於防衛功能本身，不是為了廣告追蹤。</p>
+
+    <h3>1.4 廣告</h3>
+    <p>App 內建 Google AdMob 橫幅廣告。Google 可能收集廣告識別碼、IP 位址、裝置與互動資料，用於提供與評估廣告。詳見 <a href="https://policies.google.com/privacy">Google 隱私權政策</a> 與 <a href="https://support.google.com/admob/answer/6128543">AdMob</a>。</p>
+
+    <h3>1.5 我們不主動收集的資料</h3>
+    <ul>
+      <li>不要求建立電子郵件／密碼帳號</li>
+      <li>不收集精確 GPS 位置（所在地僅在你自行填寫時才有）</li>
+      <li>不讀取聯絡人、簡訊、相片、麥克風或相機</li>
+      <li>不把無障礙服務用於讀取畫面文字或操作其他 App</li>
+    </ul>
+
+    <h2>2. 我們如何使用資料</h2>
+    <ul>
+      <li>計算指定 App 的使用時間，並在超限時顯示提醒、倒數與覺醒卡片</li>
+      <li>依你的身分檔案產生個人化的 AI 覺醒訊息與引導</li>
+      <li>記住防衛契約、用量進度與本機偏好設定</li>
+      <li>從雲端更新 AI 提示詞與公開的覺醒語句庫</li>
+      <li>顯示廣告（若該畫面有廣告元件）</li>
+      <li>改善穩定度與功能（例如遠端設定）</li>
+    </ul>
+    <p>我們不會出售你的個人或敏感資料。</p>
+
+    <h2>3. 資料分享與第三方</h2>
+    <p>為提供服務，資料會傳送給下列處理者。我們不會把資料賣給行銷名單商。</p>
+    <table>
+      <thead>
+        <tr>
+          <th>第三方</th>
+          <th>用途</th>
+          <th>可能涉及的資料</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Google Firebase<br>（Firestore、Remote Config）</td>
+          <td>儲存個人檔案、讀取公開語句庫、取得 AI 系統提示詞</td>
+          <td>裝置 ID、個人檔案、封鎖 App 套件名稱、用量摘要</td>
+        </tr>
+        <tr>
+          <td>Google Gemini<br>（Generative Language API）</td>
+          <td>產生個人化覺醒訊息與對話引導</td>
+          <td>你填寫的個人檔案欄位、當日用量摘要、引導內容</td>
+        </tr>
+        <tr>
+          <td>Google AdMob</td>
+          <td>顯示廣告</td>
+          <td>廣告識別碼、裝置與網路資訊、廣告互動</td>
+        </tr>
+        <tr>
+          <td>Google Fonts</td>
+          <td>載入部分畫面字型</td>
+          <td>IP 位址、使用者代理（由 Google 處理）</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>上述服務受各自隱私權政策拘束。Google 產品請參閱 <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>。</p>
+
+    <h2>4. 權限與敏感資料說明</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>權限／能力</th>
+          <th>為什麼需要</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>用量存取（PACKAGE_USAGE_STATS）</td>
+          <td>讀取各 App 前景使用時間，計算是否超過你設定的每日上限。</td>
+        </tr>
+        <tr>
+          <td>無障礙服務</td>
+          <td>辨識目前前景 App 的套件名稱，讓封鎖與提醒在實際使用時可靠觸發。不用來監控輸入內容或遠端控制裝置。</td>
+        </tr>
+        <tr>
+          <td>顯示在其他應用程式上層</td>
+          <td>在你使用被封鎖 App 且超限時，顯示全螢幕提醒。</td>
+        </tr>
+        <tr>
+          <td>通知、精確鬧鐘、前景服務</td>
+          <td>在背景持續監控，並在接近或超過上限時提醒。</td>
+        </tr>
+        <tr>
+          <td>查詢已安裝應用程式</td>
+          <td>讓你從清單勾選要納入防衛契約的 App。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>5. 資料保存、本機儲存與刪除</h2>
+    <ul>
+      <li><strong>本機：</strong>偏好設定、裝置 ID、快取語句與部分狀態存在裝置上。解除安裝 App 後，本機資料會被系統清除。</li>
+      <li><strong>雲端：</strong>個人檔案存在 Firestore，會保留到你提出刪除請求，或我們因營運／法律原因停止處理為止。</li>
+      <li><strong>AI 請求：</strong>傳送給 Gemini 的內容用於即時產生回覆；我們不會把完整對話另外建置成可供公開搜尋的資料庫。</li>
+    </ul>
+    <p>本 App <strong>不提供帳號註冊</strong>。若你希望刪除雲端個人檔案，請到 <a href="https://github.com/aaronfeng100-web/DopamineGuard/issues">GitHub Issues</a> 開立「資料刪除」議題，並盡量提供裝置型號、大約註冊／開始使用時間，或其他可協助我們定位該筆資料的資訊。我們會刪除對應的雲端檔案，而非僅停用。</p>
+
+    <h2>6. 安全措施</h2>
+    <p>資料傳輸使用 HTTPS。雲端儲存使用 Google Cloud／Firebase 基礎設施。請注意：任何網路傳輸與雲端儲存都無法保證絕對零風險。請不要在個人檔案中填寫身分證字號、銀行帳號或其他非本服務所需的高度敏感資料。</p>
+
+    <h2>7. 兒童</h2>
+    <p>Dopamine Guard 並非設計給 13 歲以下兒童使用，我們不會故意收集兒童的個人資料。若你認為我們誤收了兒童資料，請透過下方聯絡方式告知，我們會儘速刪除。</p>
+
+    <h2>8. 你的權利</h2>
+    <p>視你所在地適用的法律（例如 GDPR、台灣《個人資料保護法》），你可能有權請求近用、更正、刪除或限制處理你的個人資料。請透過本頁的隱私權聯絡方式提出。我們可能需要合理資訊以確認請求者身分，避免誤刪他人資料。</p>
+
+    <h2>9. 應用程式內揭露</h2>
+    <p>除本網頁外，你也可以在 App 內（權限頁與主畫面）開啟本隱私權政策。用量、無障礙、通知與疊加層等權限，會在系統設定與 App 權限頁說明用途，並在你同意後才啟用核心防衛功能。</p>
+
+    <h2>10. 政策變更</h2>
+    <p>我們可能更新本政策以反映功能或法規變化。更新後會修改「最後更新」日期，並在本網址發布新版本。重大變更時，我們會在合理範圍內於 App 內提示。</p>
+
+    <h2>11. 聯絡我們</h2>
+    <p>關於本隱私權政策或個人資料處理，請聯絡：</p>
+    <ul>
+      <li>App：Dopamine Guard</li>
+      <li>開發者：aaronfeng100-web</li>
+      <li>隱私權／資料請求：<a href="https://github.com/aaronfeng100-web/DopamineGuard/issues">github.com/aaronfeng100-web/DopamineGuard/issues</a></li>
+    </ul>
+
+    <footer>
+      <p>This page is the official privacy policy for Dopamine Guard and is provided as a publicly accessible, non-editable web page.</p>
+      <p>本頁為 Dopamine Guard 正式隱私權政策，以公開、唯讀網頁提供。</p>
+    </footer>
+  </main>
+</body>
+</html>
