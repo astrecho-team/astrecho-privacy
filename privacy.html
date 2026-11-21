@@ -262,19 +262,19 @@
       <div class="zh-text">
         <p><strong>Astrecho 星迴 依賴 Android AccessibilityService API 來提供核心數位防衛與應用程式攔截功能。請於啟用前詳閱下列聲明：</strong></p>
         <ul>
-          <li><strong>使用目的：</strong>無障礙服務<strong>僅用於即時辨識當前正在運行的前景應用程式套件名稱（Package Name）</strong>。當您使用的 App 屬於您設定的「受保護/封鎖清單」且使用時間超過每日上限時，App 會即時呈現防衛疊加畫面與覺醒提醒。</li>
-          <li><strong>絕不收集個人內容：</strong>我們<strong>絕對不會</strong>讀取、記錄或攔截您在螢幕上輸入的任何文字、密碼、聊天訊息、個人對話、金融資料或螢幕顯示內容。</li>
+          <li><strong>使用目的：</strong>無障礙服務<strong>僅用於即時辨識當前正在運行的前景應用程式套件名稱（Package Name）；若您額外啟用「網頁阻擋防護」，則會在瀏覽器內僅讀取網址列網域</strong>，在裝置本機即時比對是否屬於您設定的受保護／封鎖清單，藉以提供與 App 防衛一致的計時、金句通知或覺醒疊加畫面提醒。</li>
+          <li><strong>絕不收集個人內容：</strong>我們<strong>絕對不會</strong>讀取、記錄或攔截您在螢幕上輸入的任何文字、密碼、聊天訊息、個人對話、金融資料、網頁內文或瀏覽歷史。</li>
           <li><strong>絕不操控裝置：</strong>無障礙服務<strong>絕不</strong>用於自動點擊、手勢模擬、修改系統偏好設定或規避系統安全機制。</li>
-          <li><strong>完全本機處理：</strong>無障礙服務所偵測到的前景套件名稱僅在裝置本機端記憶體即時比對，<strong>絕不會外傳至任何遠端伺服器或第三方</strong>。</li>
+          <li><strong>完全本機處理：</strong>無障礙服務所偵測到的前景套件名稱與瀏覽器網址列網域僅在裝置本機端記憶體即時比對並立即釋放，<strong>絕不會記錄、儲存或外傳至任何遠端伺服器或第三方</strong>。</li>
         </ul>
       </div>
       <div class="en-text">
-        <p><strong>Astrecho utilizes the Android AccessibilityService API to deliver its core digital defense and app intervention features. Please review the following declaration:</strong></p>
+        <p><strong>Astrecho utilizes the Android AccessibilityService API to deliver its core digital defense, app intervention, and opt-in Website Blocker features. Please review the following declaration:</strong></p>
         <ul>
-          <li><strong>Purpose of Use:</strong> The AccessibilityService is used <strong>solely to identify the package name of the currently active foreground application</strong> in real time. When a designated restricted app exceeds your daily limit, Astrecho triggers an intervention overlay and mindfulness reminder.</li>
-          <li><strong>No Content Inspection:</strong> We <strong>never</strong> inspect, read, log, or collect your keystrokes, passwords, typed text, chat messages, financial data, or on-screen content.</li>
+          <li><strong>Purpose of Use:</strong> The AccessibilityService is used <strong>solely to identify the package name of the currently active foreground application—and when Website Blocker is enabled, the browser address-bar domain</strong>—to match against your self-configured blocklist on-device and trigger your chosen Notification or Live Block overlay flow.</li>
+          <li><strong>No Content Inspection:</strong> We <strong>never</strong> inspect, read, log, or collect your keystrokes, passwords, typed text, chat messages, financial data, web page contents, or browsing history.</li>
           <li><strong>No Device Manipulation:</strong> The AccessibilityService is <strong>never</strong> used for automated clicks, simulated gestures, changing system settings, or bypassing system security.</li>
-          <li><strong>Local-Only Processing:</strong> Foreground package detection is executed entirely in-memory on your device and is <strong>never transmitted to any remote servers or third parties</strong>.</li>
+          <li><strong>Local-Only Processing:</strong> Foreground package and address-bar domain matching runs ephemerally in-memory on your device and is <strong>never logged, stored, or transmitted to any remote servers or third parties</strong>.</li>
         </ul>
       </div>
     </section>
@@ -383,6 +383,7 @@
           <li><strong>用量統計（PACKAGE_USAGE_STATS）：</strong>取得各應用程式的前景累計時間，以計算今日是否超過限制。</li>
           <li><strong>前景套件名稱（無障礙服務）：</strong>即時辨別當前開啟的應用程式是否在受保護清單中（詳見上方顯著揭露）。</li>
           <li><strong>應用程式挑選清單：</strong>App <strong>未申請</strong>廣泛的 <code>QUERY_ALL_PACKAGES</code> 權限，僅在本機透過標準 Launcher 意圖查詢可啟動的桌面應用供您挑選受保護項目。未勾選之其他 App 資訊絕不上傳或紀錄。</li>
+          <li><strong>本機網頁阻擋（無障礙網址列比對）：</strong>僅於您手動開啟「網頁阻擋防護」並明確同意後，在瀏覽器內於本機記憶體比對網址列網域是否符合您自訂的分心網站清單，絕不建立 VPN 代理、不修改 DNS、不側錄瀏覽歷史。</li>
           <li><strong>匿名使用者 ID（Firebase Anonymous Auth）：</strong>系統採用 Firebase 匿名身分驗證簽發隨機 UID（格式如 <code>auth_uid</code> 或 <code>device_...</code>），無須輸入 Email 或密碼即可關聯您的雲端檔案。</li>
         </ul>
       </div>
@@ -391,6 +392,7 @@
           <li><strong>Usage Statistics (PACKAGE_USAGE_STATS):</strong> Reads daily foreground usage time of apps to track against your self-imposed limits.</li>
           <li><strong>Foreground Package Name (Accessibility Service):</strong> Identifies whether the active app is on your restricted list (see Prominent Disclosure above).</li>
           <li><strong>App Selection List:</strong> The app <strong>does NOT</strong> request the high-risk <code>QUERY_ALL_PACKAGES</code> permission. It queries launchable apps locally via Android Launcher Intent so you can pick target apps. Unselected apps are never cataloged or uploaded.</li>
+          <li><strong>On-Device Website Blocker (Accessibility Address-Bar Matching):</strong> When explicitly enabled by you after consent, matches browser address-bar domains solely in RAM against your chosen blocklist without VPN tunnels, DNS changes, or browsing logs.</li>
           <li><strong>Anonymous User ID (Firebase Anonymous Auth):</strong> The app uses Firebase Anonymous Authentication to generate a unique random UID without requiring email or password credentials.</li>
         </ul>
       </div>
