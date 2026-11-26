@@ -248,7 +248,7 @@
         </div>
         <div class="meta-item">
           <dt>Last Updated / 最後更新</dt>
-          <dd>2026-11-12</dd>
+          <dd>2026-11-21</dd>
         </div>
       </div>
     </header>
@@ -260,21 +260,23 @@
         <span class="en-text">⚡ Prominent Disclosure: Accessibility Service</span>
       </h2>
       <div class="zh-text">
-        <p><strong>Astrecho 星迴 依賴 Android AccessibilityService API 來提供核心數位防衛與應用程式攔截功能。請於啟用前詳閱下列聲明：</strong></p>
+        <p><strong>Astrecho 星迴 依賴 Android AccessibilityService API 來提供核心數位防衛、應用程式攔截，以及您可選擇開啟的「網頁阻擋防護」功能。請於啟用前詳閱下列聲明：</strong></p>
         <ul>
-          <li><strong>使用目的：</strong>無障礙服務<strong>僅用於即時辨識當前正在運行的前景應用程式套件名稱（Package Name）；若您額外啟用「網頁阻擋防護」，則會在瀏覽器內僅讀取網址列網域</strong>，在裝置本機即時比對是否屬於您設定的受保護／封鎖清單，藉以提供與 App 防衛一致的計時、金句通知或覺醒疊加畫面提醒。</li>
-          <li><strong>絕不收集個人內容：</strong>我們<strong>絕對不會</strong>讀取、記錄或攔截您在螢幕上輸入的任何文字、密碼、聊天訊息、個人對話、金融資料、網頁內文或瀏覽歷史。</li>
+          <li><strong>使用目的：</strong>無障礙服務<strong>僅用於即時辨識當前正在運行的前景應用程式套件名稱（Package Name）；若您於「使用時間設定」或網頁阻擋頁面額外開啟「網頁阻擋防護」，則會在瀏覽器內僅於記憶體讀取網址列網域</strong>，在裝置本機即時比對是否屬於您設定的封鎖清單，並套用與阻擋 App <strong>完全相同</strong>的每日時間與開啟次數上限、金句通知間隔、覺醒疊加畫面及立即撤退鎖定流程。</li>
+          <li><strong>免 VPN 通道、不改系統 DNS、隨時可撤回同意：</strong>網頁阻擋功能<strong>不使用</strong> <code>VpnService</code> 虛擬通道，也不修改系統 DNS 或攔截網路封包；您隨時可透過功能開關、在揭露說明對話框點選「暫不啟用」，或前往 Android 系統「無障礙」設定立即停用並撤回授權。</li>
+          <li><strong>絕不收集個人內容與瀏覽歷史：</strong>我們<strong>絕對不會</strong>讀取、記錄或攔截您在螢幕上輸入的任何文字、密碼、聊天訊息、個人對話、金融資料、網頁內文或瀏覽歷史。</li>
           <li><strong>絕不操控裝置：</strong>無障礙服務<strong>絕不</strong>用於自動點擊、手勢模擬、修改系統偏好設定或規避系統安全機制。</li>
-          <li><strong>完全本機處理：</strong>無障礙服務所偵測到的前景套件名稱與瀏覽器網址列網域僅在裝置本機端記憶體即時比對並立即釋放，<strong>絕不會記錄、儲存或外傳至任何遠端伺服器或第三方</strong>。</li>
+          <li><strong>完全本機處理：</strong>無障礙服務所偵測到的前景套件名稱、瀏覽器網址列網域以及您自訂的封鎖網站清單均僅在裝置本機處理，<strong>絕不會記錄瀏覽紀錄或將網址、清單外傳至任何遠端伺服器或第三方</strong>。</li>
         </ul>
       </div>
       <div class="en-text">
         <p><strong>Astrecho utilizes the Android AccessibilityService API to deliver its core digital defense, app intervention, and opt-in Website Blocker features. Please review the following declaration:</strong></p>
         <ul>
-          <li><strong>Purpose of Use:</strong> The AccessibilityService is used <strong>solely to identify the package name of the currently active foreground application—and when Website Blocker is enabled, the browser address-bar domain</strong>—to match against your self-configured blocklist on-device and trigger your chosen Notification or Live Block overlay flow.</li>
-          <li><strong>No Content Inspection:</strong> We <strong>never</strong> inspect, read, log, or collect your keystrokes, passwords, typed text, chat messages, financial data, web page contents, or browsing history.</li>
+          <li><strong>Purpose of Use:</strong> The AccessibilityService is used <strong>solely to identify the package name of the currently active foreground application—and when you enable the opt-in Website Blocker in Usage Time Settings, to check only the browser address-bar domain in memory</strong> against your blocklist, applying the <strong>exact same</strong> daily usage limit, launch limit, reminder interval, Notification or Live Block overlay, and Retreat Lock flow as blocked apps.</li>
+          <li><strong>No VPN, No DNS Changes &amp; Instant Revocation:</strong> Website Blocker uses <strong>no</strong> <code>VpnService</code> tunnel, makes no DNS changes, and never intercepts network traffic. You can disable protection and revoke disclosure consent at any time using the toggle, by tapping "Not now" inside the disclosure dialog, or in Android Accessibility settings.</li>
+          <li><strong>No Content or Browsing History Collection:</strong> We <strong>never</strong> inspect, read, log, or collect your keystrokes, passwords, typed text, chat messages, financial data, web page contents, or browsing history.</li>
           <li><strong>No Device Manipulation:</strong> The AccessibilityService is <strong>never</strong> used for automated clicks, simulated gestures, changing system settings, or bypassing system security.</li>
-          <li><strong>Local-Only Processing:</strong> Foreground package and address-bar domain matching runs ephemerally in-memory on your device and is <strong>never logged, stored, or transmitted to any remote servers or third parties</strong>.</li>
+          <li><strong>Strictly On-Device Processing:</strong> Foreground package matching, browser address-bar domain checks, and your configured blocked website presets/domains stay strictly on your device—<strong>zero browsing history is ever logged, stored, or transmitted to any remote servers or third parties</strong>.</li>
         </ul>
       </div>
     </section>
@@ -339,20 +341,20 @@
         <ul>
           <li>暱稱、年齡區間、性別、職業、所在城市/地區（自願文字填寫，無 GPS 定位）</li>
           <li>時薪估值、個人里程碑目標、榜樣、家庭與生活連結描述</li>
-          <li>每日用量上限、自訂封鎖應用程式與提醒方式設定</li>
+          <li>每日用量上限、開啟次數上限、提醒間隔、自訂封鎖應用程式與提醒方式設定</li>
           <li>匿名好友代碼（Friend Code）與互相致敬（Respects）紀錄</li>
         </ul>
-        <p>上述資訊儲存於裝置本機，並透過加密通道同步至 Google Cloud Firestore，用於跨裝置設定保存與好友進度同步；您自行匯入的個人化覺醒金句則僅儲存於裝置本機，不會上傳雲端。</p>
+        <p>上述資訊儲存於裝置本機，並透過加密通道同步至 Google Cloud Firestore，用於跨裝置設定保存與好友進度同步；您在「使用時間設定」中選取的封鎖網站預設類別、自訂網域清單及您自行匯入的個人化覺醒金句，則<strong>僅儲存於裝置本機</strong>，不會上傳雲端。</p>
       </div>
       <div class="en-text">
         <p>When configuring your profile and defense contract, you may voluntarily provide:</p>
         <ul>
           <li>Nickname, age range, gender, occupation, location description (text-only, NO GPS)</li>
           <li>Hourly wage estimate, life goals, role models, core motivations</li>
-          <li>Daily app limits, target restricted apps, and alert mode settings</li>
+          <li>Daily app limits, launch limits, reminder intervals, target restricted apps, and alert mode settings</li>
           <li>Anonymous Friend Code and mutual respect interactions</li>
         </ul>
-        <p>This data is stored locally and synchronized to Google Cloud Firestore via encrypted HTTPS for state persistence and friend progress syncing; any personalized awakening quotes you import are stored strictly locally on your device and never uploaded to the cloud.</p>
+        <p>This data is stored locally and synchronized to Google Cloud Firestore via encrypted HTTPS for state persistence and friend progress syncing; your blocked website preset categories and custom domain lists configured in Usage Time Settings, as well as any personalized awakening quotes you import, are stored <strong>strictly locally on your device</strong> and never uploaded to the cloud.</p>
       </div>
 
       <h3>
@@ -383,7 +385,7 @@
           <li><strong>用量統計（PACKAGE_USAGE_STATS）：</strong>取得各應用程式的前景累計時間，以計算今日是否超過限制。</li>
           <li><strong>前景套件名稱（無障礙服務）：</strong>即時辨別當前開啟的應用程式是否在受保護清單中（詳見上方顯著揭露）。</li>
           <li><strong>應用程式挑選清單：</strong>App <strong>未申請</strong>廣泛的 <code>QUERY_ALL_PACKAGES</code> 權限，僅在本機透過標準 Launcher 意圖查詢可啟動的桌面應用供您挑選受保護項目。未勾選之其他 App 資訊絕不上傳或紀錄。</li>
-          <li><strong>本機網頁阻擋（無障礙網址列比對）：</strong>僅於您手動開啟「網頁阻擋防護」並明確同意後，在瀏覽器內於本機記憶體比對網址列網域是否符合您自訂的分心網站清單，絕不建立 VPN 代理、不修改 DNS、不側錄瀏覽歷史。</li>
+          <li><strong>本機網頁阻擋（無障礙網址列比對）：</strong>僅於您手動開啟「網頁阻擋防護」並明確同意後，在瀏覽器內於本機記憶體比對網址列網域是否符合您的封鎖網站清單；符合之網站會計入與受保護 App 相同的每日使用時間／開啟次數上限、提醒間隔與立即撤退鎖定流程。網頁阻擋規則與累計計數僅保存於本機，絕不建立 VPN 代理、不修改系統 DNS、亦不側錄或上傳任何瀏覽歷史。</li>
           <li><strong>匿名使用者 ID（Firebase Anonymous Auth）：</strong>系統採用 Firebase 匿名身分驗證簽發隨機 UID（格式如 <code>auth_uid</code> 或 <code>device_...</code>），無須輸入 Email 或密碼即可關聯您的雲端檔案。</li>
         </ul>
       </div>
@@ -392,7 +394,7 @@
           <li><strong>Usage Statistics (PACKAGE_USAGE_STATS):</strong> Reads daily foreground usage time of apps to track against your self-imposed limits.</li>
           <li><strong>Foreground Package Name (Accessibility Service):</strong> Identifies whether the active app is on your restricted list (see Prominent Disclosure above).</li>
           <li><strong>App Selection List:</strong> The app <strong>does NOT</strong> request the high-risk <code>QUERY_ALL_PACKAGES</code> permission. It queries launchable apps locally via Android Launcher Intent so you can pick target apps. Unselected apps are never cataloged or uploaded.</li>
-          <li><strong>On-Device Website Blocker (Accessibility Address-Bar Matching):</strong> When explicitly enabled by you after consent, matches browser address-bar domains solely in RAM against your chosen blocklist without VPN tunnels, DNS changes, or browsing logs.</li>
+          <li><strong>On-Device Website Blocker (Accessibility Address-Bar Matching):</strong> Only when explicitly enabled by you after consent, matches browser address-bar domains strictly in RAM against your chosen blocklist; matched sites share the exact same daily time/launch limits, reminder intervals, and Retreat Lock flow as blocked apps. Your website rules and daily counters stay strictly on-device with no VPN tunnels, no DNS changes, and zero browsing logs.</li>
           <li><strong>Anonymous User ID (Firebase Anonymous Auth):</strong> The app uses Firebase Anonymous Authentication to generate a unique random UID without requiring email or password credentials.</li>
         </ul>
       </div>
@@ -407,7 +409,8 @@
           <li>❌ 不收集精確 GPS 地理定位資訊</li>
           <li>❌ 不讀取通訊錄聯絡人、通話紀錄或 SMS 簡訊</li>
           <li>❌ 不開啟相機硬體拍攝或麥克風收音</li>
-          <li>❌ 不透過無障礙服務讀取螢幕內容、密碼或聊天對話</li>
+          <li>❌ 不透過無障礙服務讀取螢幕內容、密碼、聊天對話，亦不記錄瀏覽歷史</li>
+          <li>❌ 不建立 VPN 虛擬通道、攔截網路流量封包或修改系統 DNS 設定</li>
         </ul>
       </div>
       <div class="en-text">
@@ -416,7 +419,8 @@
           <li>❌ No precise GPS geolocation tracking</li>
           <li>❌ No access to contacts, call logs, or SMS text messages</li>
           <li>❌ No background camera recording or microphone audio capture</li>
-          <li>❌ No on-screen text, password, or chat message inspection via Accessibility API</li>
+          <li>❌ No on-screen text, password, or chat message inspection via Accessibility API, and no browsing history logging</li>
+          <li>❌ No VPN tunnels, network traffic interception, or system DNS modifications</li>
         </ul>
       </div>
     </section>
@@ -429,7 +433,7 @@
       </h2>
       <div class="zh-text">
         <ul>
-          <li>計算指定應用的使用時間，並在超限時觸發全螢幕防衛覆蓋、倒數與心理覺醒卡片。</li>
+          <li>計算指定應用與（於您啟用網頁阻擋時）已封鎖網站的使用時間與開啟次數，並依您設定的規則觸發金句通知、全螢幕防衛覆蓋、倒數與心理覺醒卡片。</li>
           <li>依據您的個人目標在本機組裝可複製的 AI 提示詞模板，供您自由貼至外部 AI（如 ChatGPT、Claude 或 Gemini）生成專屬覺醒金句並匯入裝置本機。</li>
           <li>跨次儲存您的防衛契約、習慣成長樹等級、成就解鎖與時間貨幣狀態。</li>
           <li>提供好友代碼互聯與彼此致敬（Respects）激勵功能。</li>
@@ -439,7 +443,7 @@
       </div>
       <div class="en-text">
         <ul>
-          <li>Calculate usage times of monitored apps and trigger full-screen defense overlays upon limit breach.</li>
+          <li>Calculate usage time and launches of monitored apps and (when Website Blocker is enabled) blocked websites, and trigger reminder notifications, full-screen defense overlays, countdowns, and awakening cards according to your unified rules.</li>
           <li>Locally package copyable AI prompt templates from your goals so you can optionally generate personalized awakening quotes with external AI tools (such as ChatGPT, Claude, or Gemini) and import them locally.</li>
           <li>Persist your defense contracts, growth tree nodes, milestone unlocks, and time currency.</li>
           <li>Enable friend pairing via Friend Codes and mutual respect encouragement.</li>
@@ -524,7 +528,7 @@
           <tbody>
             <tr>
               <td><code>BIND_ACCESSIBILITY_SERVICE</code><br>(無障礙服務)</td>
-              <td><span class="zh-text">於前景即時偵測目標應用之套件名稱以觸發防衛攔截（不讀取內容）。</span><span class="en-text">Real-time foreground package name detection for defense triggering (no content inspection).</span></td>
+              <td><span class="zh-text">於前景即時偵測目標應用套件名稱，並在您啟用網頁阻擋時僅於本機記憶體比對瀏覽器網址列網域，以執行一致的用量防衛攔截（不讀取頁面內容、輸入文字或紀錄瀏覽歷史）。</span><span class="en-text">Detects active foreground package names and, when Website Blocker is opted in, matches browser address-bar domains in RAM for unified app/website defense triggering (no page content, keystrokes, or browsing logs read or stored).</span></td>
             </tr>
             <tr>
               <td><code>PACKAGE_USAGE_STATS</code><br>(用量存取)</td>
@@ -532,7 +536,7 @@
             </tr>
             <tr>
               <td><code>SYSTEM_ALERT_WINDOW</code><br>(在其他應用程式上層顯示)</td>
-              <td><span class="zh-text">在您超過使用上限時，顯示醒目的全螢幕提醒與心理覺醒倒數卡片。</span><span class="en-text">Displays full-screen intervention overlays and countdown cards when limits are reached.</span></td>
+              <td><span class="zh-text">在您超過受保護 App 或封鎖網站使用上限，或處於立即撤退鎖定期間時，顯示醒目的全螢幕提醒與心理覺醒倒數卡片。</span><span class="en-text">Displays full-screen intervention overlays and countdown cards when protected app or blocked website limits are reached or during Retreat Lock.</span></td>
             </tr>
             <tr>
               <td><code>FOREGROUND_SERVICE</code><br>(前景服務)</td>
